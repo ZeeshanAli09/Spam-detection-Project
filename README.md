@@ -40,6 +40,4 @@ Accuracy: ~98%
 Confusion Matrix and predictions shown visually
 
 
-🏫 Air University, Cyber Security Student
 
-💼 AI Intern at HighTech Software House
